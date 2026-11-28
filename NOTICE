@@ -1,0 +1,8 @@
+Chinese AI Tutor Local
+Copyright 2026.
+
+This application is a local-first educational prototype for learning Mandarin Chinese.
+It does not include paid API integrations and does not bundle proprietary model weights.
+
+Third-party components retain their own copyrights and licenses.
+See THIRD_PARTY_NOTICES.md.

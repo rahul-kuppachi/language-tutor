@@ -1,0 +1,49 @@
+{
+  "name": "chinese-ai-tutor-local",
+  "version": "0.1.0",
+  "description": "Local-first Chinese AI tutor for kids using open-source components: Qwen/Ollama, Vosk, Piper, SQLite, Electron.",
+  "license": "Apache-2.0",
+  "private": true,
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "concurrently -k -n api,ui,electron -c blue,green,magenta \"npm:dev:api\" \"npm:dev:ui\" \"npm:dev:electron\"",
+    "dev:api": "tsx server/src/index.ts",
+    "dev:ui": "vite --host 127.0.0.1 --port 5173",
+    "dev:electron": "wait-on tcp:3777 tcp:5173 && ELECTRON_START_URL=http://127.0.0.1:5173 electron .",
+    "typecheck": "tsc --noEmit",
+    "build:ui": "vite build",
+    "start:api": "node dist/server/index.js",
+    "setup:models": "bash scripts/setup-models-macos.sh",
+    "ollama:qwen": "ollama pull qwen3:4b",
+    "clean": "rm -rf dist node_modules/.vite"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "better-sqlite3": "latest",
+    "concurrently": "latest",
+    "cors": "latest",
+    "dotenv": "latest",
+    "electron": "latest",
+    "express": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "tsx": "latest",
+    "typescript": "latest",
+    "uuid": "latest",
+    "vite": "latest",
+    "vosk": "latest",
+    "wait-on": "latest"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "latest",
+    "@types/cors": "latest",
+    "@types/express": "latest",
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "@types/uuid": "latest"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,222 @@
+[
+  {
+    "id": "zh_l0_001_hello",
+    "language": "zh-CN",
+    "level": 0,
+    "order": 1,
+    "title": "Say Hello",
+    "objective": "Learn to say hello politely in Mandarin.",
+    "type": "word",
+    "tutorIntro": "Today we learn how to say hello in Chinese. Listen and repeat.",
+    "word": {
+      "id": "zh_word_nihao",
+      "hanzi": "你好",
+      "pinyin": "nǐ hǎo",
+      "pinyinNumbered": "ni3 hao3",
+      "english": "hello",
+      "syllables": ["ni", "hao"],
+      "tonePattern": [3, 3],
+      "acceptedTranscripts": ["你好", "ni hao", "nǐ hǎo", "ni3 hao3"],
+      "imagePath": "images/hello.svg"
+    },
+    "quiz": { "question": "Does 你好 mean hello or goodbye?", "choices": ["hello", "goodbye"], "answer": "hello" }
+  },
+  {
+    "id": "zh_l0_002_goodbye",
+    "language": "zh-CN",
+    "level": 0,
+    "order": 2,
+    "title": "Say Goodbye",
+    "objective": "Learn a friendly goodbye phrase.",
+    "type": "word",
+    "tutorIntro": "Now we learn goodbye in Chinese. Listen carefully.",
+    "word": {
+      "id": "zh_word_zaijian",
+      "hanzi": "再见",
+      "pinyin": "zài jiàn",
+      "pinyinNumbered": "zai4 jian4",
+      "english": "goodbye",
+      "syllables": ["zai", "jian"],
+      "tonePattern": [4, 4],
+      "acceptedTranscripts": ["再见", "zai jian", "zài jiàn", "zai4 jian4"],
+      "imagePath": "images/goodbye.svg"
+    },
+    "quiz": { "question": "When do we say 再见?", "choices": ["when leaving", "when eating"], "answer": "when leaving" }
+  },
+  {
+    "id": "zh_l0_003_thankyou",
+    "language": "zh-CN",
+    "level": 0,
+    "order": 3,
+    "title": "Say Thank You",
+    "objective": "Learn to thank someone in Mandarin.",
+    "type": "word",
+    "tutorIntro": "Let’s learn thank you in Chinese. Smile and repeat.",
+    "word": {
+      "id": "zh_word_xiexie",
+      "hanzi": "谢谢",
+      "pinyin": "xiè xie",
+      "pinyinNumbered": "xie4 xie5",
+      "english": "thank you",
+      "syllables": ["xie", "xie"],
+      "tonePattern": [4, 5],
+      "acceptedTranscripts": ["谢谢", "xie xie", "xiè xie", "xie4 xie5"],
+      "imagePath": "images/thankyou.svg"
+    },
+    "quiz": { "question": "谢谢 means...", "choices": ["thank you", "cat"], "answer": "thank you" }
+  },
+  {
+    "id": "zh_l0_004_i_me",
+    "language": "zh-CN",
+    "level": 0,
+    "order": 4,
+    "title": "I / Me",
+    "objective": "Learn the word for I or me.",
+    "type": "word",
+    "tutorIntro": "This word helps you talk about yourself.",
+    "word": {
+      "id": "zh_word_wo",
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "pinyinNumbered": "wo3",
+      "english": "I / me",
+      "syllables": ["wo"],
+      "tonePattern": [3],
+      "acceptedTranscripts": ["我", "wo", "wǒ", "wo3"],
+      "imagePath": "images/me.svg"
+    },
+    "quiz": { "question": "我 means...", "choices": ["I or me", "you"], "answer": "I or me" }
+  },
+  {
+    "id": "zh_l0_005_you",
+    "language": "zh-CN",
+    "level": 0,
+    "order": 5,
+    "title": "You",
+    "objective": "Learn the word for you.",
+    "type": "word",
+    "tutorIntro": "Now we learn how to say you in Chinese.",
+    "word": {
+      "id": "zh_word_ni",
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "pinyinNumbered": "ni3",
+      "english": "you",
+      "syllables": ["ni"],
+      "tonePattern": [3],
+      "acceptedTranscripts": ["你", "ni", "nǐ", "ni3"],
+      "imagePath": "images/you.svg"
+    },
+    "quiz": { "question": "你 means...", "choices": ["you", "dog"], "answer": "you" }
+  },
+  {
+    "id": "zh_l0_006_one",
+    "language": "zh-CN",
+    "level": 0,
+    "order": 6,
+    "title": "Number One",
+    "objective": "Learn your first Mandarin number.",
+    "type": "word",
+    "tutorIntro": "Let’s count in Chinese. First number: one.",
+    "word": {
+      "id": "zh_word_yi",
+      "hanzi": "一",
+      "pinyin": "yī",
+      "pinyinNumbered": "yi1",
+      "english": "one",
+      "syllables": ["yi"],
+      "tonePattern": [1],
+      "acceptedTranscripts": ["一", "yi", "yī", "yi1"],
+      "imagePath": "images/one.svg"
+    },
+    "quiz": { "question": "一 means...", "choices": ["one", "three"], "answer": "one" }
+  },
+  {
+    "id": "zh_l0_007_red",
+    "language": "zh-CN",
+    "level": 0,
+    "order": 7,
+    "title": "The Color Red",
+    "objective": "Learn your first color in Mandarin.",
+    "type": "word",
+    "tutorIntro": "Colors are fun. Today we learn red.",
+    "word": {
+      "id": "zh_word_hongse",
+      "hanzi": "红色",
+      "pinyin": "hóng sè",
+      "pinyinNumbered": "hong2 se4",
+      "english": "red",
+      "syllables": ["hong", "se"],
+      "tonePattern": [2, 4],
+      "acceptedTranscripts": ["红色", "hong se", "hóng sè", "hong2 se4"],
+      "imagePath": "images/red.svg"
+    },
+    "quiz": { "question": "红色 is which color?", "choices": ["red", "blue"], "answer": "red" }
+  },
+  {
+    "id": "zh_l0_008_cat",
+    "language": "zh-CN",
+    "level": 0,
+    "order": 8,
+    "title": "Cat",
+    "objective": "Learn an animal word.",
+    "type": "word",
+    "tutorIntro": "Animal words are fun. This one is cat.",
+    "word": {
+      "id": "zh_word_mao",
+      "hanzi": "猫",
+      "pinyin": "māo",
+      "pinyinNumbered": "mao1",
+      "english": "cat",
+      "syllables": ["mao"],
+      "tonePattern": [1],
+      "acceptedTranscripts": ["猫", "mao", "māo", "mao1"],
+      "imagePath": "images/cat.svg"
+    },
+    "quiz": { "question": "猫 means...", "choices": ["cat", "water"], "answer": "cat" }
+  },
+  {
+    "id": "zh_l0_009_dog",
+    "language": "zh-CN",
+    "level": 0,
+    "order": 9,
+    "title": "Dog",
+    "objective": "Learn another animal word.",
+    "type": "word",
+    "tutorIntro": "Now let’s learn dog in Chinese.",
+    "word": {
+      "id": "zh_word_gou",
+      "hanzi": "狗",
+      "pinyin": "gǒu",
+      "pinyinNumbered": "gou3",
+      "english": "dog",
+      "syllables": ["gou"],
+      "tonePattern": [3],
+      "acceptedTranscripts": ["狗", "gou", "gǒu", "gou3"],
+      "imagePath": "images/dog.svg"
+    },
+    "quiz": { "question": "狗 means...", "choices": ["dog", "red"], "answer": "dog" }
+  },
+  {
+    "id": "zh_l0_010_my_name_is",
+    "language": "zh-CN",
+    "level": 1,
+    "order": 10,
+    "title": "My Name Is...",
+    "objective": "Learn your first useful sentence pattern.",
+    "type": "sentence",
+    "tutorIntro": "This sentence helps you introduce yourself.",
+    "word": {
+      "id": "zh_phrase_wojiao",
+      "hanzi": "我叫",
+      "pinyin": "wǒ jiào",
+      "pinyinNumbered": "wo3 jiao4",
+      "english": "my name is",
+      "syllables": ["wo", "jiao"],
+      "tonePattern": [3, 4],
+      "acceptedTranscripts": ["我叫", "wo jiao", "wǒ jiào", "wo3 jiao4"],
+      "imagePath": "images/name.svg"
+    },
+    "quiz": { "question": "我叫 means...", "choices": ["my name is", "goodbye"], "answer": "my name is" }
+  }
+]
